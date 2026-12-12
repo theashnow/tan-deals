@@ -1,0 +1,35 @@
+# TAN Deals
+> TAN Deals is an independent product-picks site by TheAshNow Group. It lists popular Amazon India products and hosting tools with what to check before buying. Prices are not shown; they stay on the store. Contains affiliate links.
+
+## Main pages
+- [Home](https://deals.theashnow.com/): All categories
+- [All products](https://deals.theashnow.com/products/): Every listed product
+- [Affiliate disclosure](https://deals.theashnow.com/affiliate-disclosure/): How the site earns
+
+## Categories
+- [Hosting & Website Tools](https://deals.theashnow.com/category/hosting/): Web hosting and website tools for blogs, businesses and online stores.
+- [Watches & Accessories](https://deals.theashnow.com/category/watches-accessories/): Watches and everyday accessories worth a look on Amazon India.
+- [Fashion](https://deals.theashnow.com/category/fashion/): Clothing and innerwear picks from popular brands on Amazon India.
+- [Baby](https://deals.theashnow.com/category/baby/): Baby care essentials, picked for everyday use.
+- [Beauty & Personal Care](https://deals.theashnow.com/category/beauty/): Skincare and body care picks from well-known brands.
+- [Electronics](https://deals.theashnow.com/category/electronics/): Useful everyday gadgets and accessories.
+
+## Products
+- [Hostinger Web Hosting](https://deals.theashnow.com/p/hostinger-web-hosting/): Budget-friendly web hosting for blogs, business sites and small online stores.
+- [Hostinger WordPress Hosting](https://deals.theashnow.com/p/hostinger-wordpress-hosting/): Hosting plans set up for WordPress sites, from blogs to business pages.
+- [Hostinger Website Builder](https://deals.theashnow.com/p/hostinger-website-builder/): A drag-and-drop builder for people who want a website without coding.
+- [Casio Vintage A158WA-1Q Digital Watch (Grey)](https://deals.theashnow.com/p/casio-a158wa-1q-digital-watch/): A retro digital watch with a steel-look bracelet, alarm, stopwatch and backlight.
+- [LEDO Women's Leather Organizer for Watches](https://deals.theashnow.com/p/ledo-leather-watch-organizer/): A leather organizer for keeping watches and small accessories together and scratch-free.
+- [Pampers Premium Care Diapers (Monthly Pack)](https://deals.theashnow.com/p/pampers-premium-care-diapers/): A large monthly pack of Pampers Premium Care diapers for everyday use.
+- [Alan Jones Clothing Sweatshirt (Mauve)](https://deals.theashnow.com/p/alan-jones-mauve-sweatshirt/): A casual sweatshirt in mauve for cooler days.
+- [Allen Solly Men's Regular Fit (Jet Black)](https://deals.theashnow.com/p/allen-solly-regular-fit-jet-black/): A regular-fit menswear piece from Allen Solly in jet black.
+- [Jockey Women's Hipster (Dark Assorted)](https://deals.theashnow.com/p/jockey-womens-hipster/): Everyday hipster innerwear from Jockey in assorted dark colours.
+- [Trylo T-Fit Bra (Mink)](https://deals.theashnow.com/p/trylo-t-fit-bra-mink/): An everyday T-shirt style bra from Trylo in a mink shade.
+- [SJeware Women's Solid Wear (SJW-2013)](https://deals.theashnow.com/p/sjeware-womens-solid-wear/): A solid-colour women's garment from SJeware, model SJW-2013.
+- [Ambrane Unbreakable Braided Charging Cable](https://deals.theashnow.com/p/ambrane-unbreakable-braided-charging-cable/): A braided charging cable built to resist bending and fraying.
+- [Cetaphil Hydrating Sulphate-Free Cleanser with Niacinamide](https://deals.theashnow.com/p/cetaphil-hydrating-sulphate-free-niacinamide/): A sulphate-free hydrating skincare product from Cetaphil with niacinamide, made for sensitive skin.
+- [NIVEA Nourishing Body Lotion (600 ml)](https://deals.theashnow.com/p/nivea-nourishing-body-lotion-600ml/): A large 600 ml nourishing body lotion for daily moisturising.
+
+## Publisher
+TheAshNow Group - https://group.theashnow.com
+Contact: ceo@theashnow.com

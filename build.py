@@ -6,7 +6,15 @@ import json, html, os, re, datetime
 
 SITE = "https://deals.theashnow.com"
 NAME = "TAN Deals"
-GA_ID = "G-B1FE0M7YMG"   # set to "" to remove analytics
+GTM_ID = "GTM-KDH7N389"          # Google Tag Manager container (GA4, Meta Pixel, Cuelinks go inside GTM)
+GA_ID = "G-B1FE0M7YMG"           # GA4 ID, set up as a "Google tag" inside GTM. Direct gtag below stays OFF to avoid double counting.
+DIRECT_GA = False                # True only if you stop using GTM
+GSC_VERIFY = ""                  # Google Search Console meta token (content value), optional
+BING_VERIFY = ""                 # Bing Webmaster meta token (content value), optional
+OG_IMAGE = SITE_OG = "https://deals.theashnow.com/assets/og-default.png"
+LOGO_PNG = "https://deals.theashnow.com/assets/logo-512.png"
+AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web", "anthropic-ai", "PerplexityBot",
+           "Google-Extended", "Applebot-Extended", "CCBot", "Bingbot", "Amazonbot", "cohere-ai", "Meta-ExternalAgent"]
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 GROUP_URL = "https://group.theashnow.com"
 
@@ -135,22 +143,30 @@ def footer():
 <a class="visit" href="{GROUP_URL}" target="_blank" rel="noopener">Visit group.theashnow.com</a></div><ul>{brands}</ul></div></div>
 <div class="wrap f-copy"><span>&copy; {YEAR} {NAME}, a TheAshNow Group brand. All rights reserved.</span><span>Amazon and the Amazon logo are trademarks of Amazon.com, Inc. or its affiliates.</span></div></footer>"""
 
-def page(path, title, desc, body, canonical, extra_head="", active="", noindex=False, filename="index.html"):
+def page(path, title, desc, body, canonical, extra_head="", active="", noindex=False, filename="index.html", og_image=None, og_type="website"):
+    gtm_head = (f"<script>(function(w,d,s,l,i){{w[l]=w[l]||[];w[l].push({{'gtm.start':new Date().getTime(),event:'gtm.js'}});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}})(window,document,'script','dataLayer','{GTM_ID}');</script>") if GTM_ID else ""
+    gtm_body = (f'<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>') if GTM_ID else ""
     ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>'
-          f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA_ID}');</script>") if GA_ID else ""
-    robots = '<meta name="robots" content="noindex,follow">' if noindex else ""
+          f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA_ID}');</script>") if (DIRECT_GA and GA_ID) else ""
+    robots = '<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">'
+    verify = (f'<meta name="google-site-verification" content="{GSC_VERIFY}">' if GSC_VERIFY else "") + (f'<meta name="msvalidate.01" content="{BING_VERIFY}">' if BING_VERIFY else "")
+    img = og_image or OG_IMAGE
     doc = f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en-IN"><head>{gtm_head}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
-<meta name="description" content="{e(desc)}">{robots}
+<meta name="description" content="{e(desc)}">{robots}{verify}
 <link rel="canonical" href="{canonical}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#2a2f9e">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
+<meta name="author" content="TheAshNow Group"><meta name="theme-color" content="#2a2f9e">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:type" content="website"><meta property="og:url" content="{canonical}"><meta property="og:site_name" content="{NAME}">
+<meta property="og:type" content="{og_type}"><meta property="og:url" content="{canonical}"><meta property="og:site_name" content="{NAME}"><meta property="og:locale" content="en_IN">
+<meta property="og:image" content="{e(img)}"><meta property="og:image:alt" content="{e(title)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{e(img)}"><meta name="twitter:site" content="@Ashutosh_TAN">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 {FONTS}{CRIT}<link rel="stylesheet" href="/assets/style.css?v={VER}">{extra_head}{ga}
-</head><body>
+</head><body>{gtm_body}
 {header(active)}
 <main id="main" class="wrap">{body}</main>
 {footer()}
@@ -173,9 +189,11 @@ body = f'<section class="hero"><h1>Smart picks from Amazon India and trusted bra
 for k in used:
     ps = [p for p in products if p["category"] == k]
     body += f'<h2><a href="/category/{k}/" style="color:inherit;text-decoration:none">{e(CATS[k][0])}</a></h2>{grid(ps)}'
-org = {"@context": "https://schema.org", "@type": "Organization", "name": NAME, "url": SITE + "/",
-       "parentOrganization": {"@type": "Organization", "name": "TheAshNow Group", "url": GROUP_URL},
-       "sameAs": [u for n, u, i in SOCIAL]}
+org = {"@context": "https://schema.org", "@graph": [
+    {"@type": "Organization", "@id": SITE + "/#org", "name": NAME, "url": SITE + "/", "logo": LOGO_PNG, "email": "ceo@theashnow.com",
+     "parentOrganization": {"@type": "Organization", "name": "TheAshNow Group", "url": GROUP_URL},
+     "sameAs": [u for n, u, i in SOCIAL if "theashnow.com" not in u] + ["https://theashnow.com", "https://group.theashnow.com"]},
+    {"@type": "WebSite", "@id": SITE + "/#website", "name": NAME, "url": SITE + "/", "inLanguage": "en-IN", "publisher": {"@id": SITE + "/#org"}}]}
 page("", f"{NAME} | Amazon India Deals and Product Picks", "Popular Amazon India products across fashion, beauty, baby, watches and electronics, plus hosting tools, with what to check before you buy.",
      body, SITE + "/", f'<script type="application/ld+json">{json.dumps(org)}</script>')
 
@@ -210,7 +228,7 @@ for p in products:
 <h2>Check before you buy</h2><ul class="plain">{''.join(f'<li>{e(x)}</li>' for x in p['check'])}</ul>
 {cta}</div></article>""" + (f"<h2>More in {e(cn)}</h2>{grid(more)}" if more else "")
     page(f"p/{p['slug']}", f"{p['title']} | {NAME}", p["summary"] + f" What to check before you buy on {store}.", b, url,
-         f'<script type="application/ld+json">{json.dumps(ld)}</script>', active=p["category"])
+         f'<script type="application/ld+json">{json.dumps(ld)}</script>', active=p["category"], og_image=(s or None))
 
 # Disclosure (written)
 page("affiliate-disclosure", f"Affiliate Disclosure | {NAME}", f"How {NAME} earns money from Amazon and other affiliate links.",
@@ -247,7 +265,9 @@ json.dump([{"t": p["title"], "b": p["brand"], "c": CATS[p["category"]][0], "s": 
 open(os.path.join(OUT, "assets", "favicon.svg"), "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#2a2f9e"/><path d="M9 9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7 4-7-4z" fill="#ffc533"/><circle cx="16" cy="12" r="2" fill="#1b1400"/></svg>')
 urls = ["/", "/products/", "/sitemap/", "/affiliate-disclosure/"] + [f"/category/{k}/" for k in used] + [f"/p/{p['slug']}/" for p in products]
 open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
-open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+open(os.path.join(OUT, "robots.txt"), "w").write("User-agent: *\nAllow: /\nDisallow: /assets/search.json\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS) + f"Sitemap: {SITE}/sitemap.xml\n")
+llms = f"# {NAME}\n> {NAME} is an independent product-picks site by TheAshNow Group. It lists popular Amazon India products and hosting tools with what to check before buying. Prices are not shown; they stay on the store. Contains affiliate links.\n\n## Main pages\n- [Home]({SITE}/): All categories\n- [All products]({SITE}/products/): Every listed product\n- [Affiliate disclosure]({SITE}/affiliate-disclosure/): How the site earns\n\n## Categories\n" + "".join(f"- [{CATS[k][0]}]({SITE}/category/{k}/): {CATS[k][1]}\n" for k in used) + "\n## Products\n" + "".join(f"- [{p['title']}]({SITE}/p/{p['slug']}/): {p['summary']}\n" for p in products) + f"\n## Publisher\nTheAshNow Group - {GROUP_URL}\nContact: ceo@theashnow.com\n"
+open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8").write(llms)
 open(os.path.join(OUT, "CNAME"), "w").write("deals.theashnow.com\n")
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 print(f"Built {len(products)} products, {len(stubs)} placeholder pages, {len(IMG)} images from images.txt")
