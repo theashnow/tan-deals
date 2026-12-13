@@ -1,0 +1,175 @@
+[
+ {
+  "cc": "us",
+  "iso": "US",
+  "name": "United States",
+  "short": "USA",
+  "hreflang": "en-US",
+  "locale": "en_US",
+  "currency": "USD",
+  "symbol": "$",
+  "continent": "North America",
+  "tz": [
+   "America/New_York",
+   "America/Chicago",
+   "America/Denver",
+   "America/Los_Angeles",
+   "America/Phoenix",
+   "America/Anchorage",
+   "America/Honolulu",
+   "America/Detroit",
+   "America/Boise",
+   "America/Juneau",
+   "America/Adak",
+   "America/Indiana/Indianapolis",
+   "America/Kentucky/Louisville"
+  ]
+ },
+ {
+  "cc": "in",
+  "iso": "IN",
+  "name": "India",
+  "short": "India",
+  "hreflang": "en-IN",
+  "locale": "en_IN",
+  "currency": "INR",
+  "symbol": "₹",
+  "continent": "Asia",
+  "tz": [
+   "Asia/Kolkata",
+   "Asia/Calcutta"
+  ]
+ },
+ {
+  "cc": "uk",
+  "iso": "GB",
+  "name": "United Kingdom",
+  "short": "UK",
+  "hreflang": "en-GB",
+  "locale": "en_GB",
+  "currency": "GBP",
+  "symbol": "£",
+  "continent": "Europe",
+  "tz": [
+   "Europe/London"
+  ]
+ },
+ {
+  "cc": "ca",
+  "iso": "CA",
+  "name": "Canada",
+  "short": "Canada",
+  "hreflang": "en-CA",
+  "locale": "en_CA",
+  "currency": "CAD",
+  "symbol": "C$",
+  "continent": "North America",
+  "tz": [
+   "America/Toronto",
+   "America/Vancouver",
+   "America/Edmonton",
+   "America/Winnipeg",
+   "America/Halifax",
+   "America/St_Johns",
+   "America/Regina",
+   "America/Montreal",
+   "America/Moncton",
+   "America/Whitehorse",
+   "America/Yellowknife",
+   "America/Iqaluit"
+  ]
+ },
+ {
+  "cc": "au",
+  "iso": "AU",
+  "name": "Australia",
+  "short": "Australia",
+  "hreflang": "en-AU",
+  "locale": "en_AU",
+  "currency": "AUD",
+  "symbol": "A$",
+  "continent": "Oceania",
+  "tz": [
+   "Australia/Sydney",
+   "Australia/Melbourne",
+   "Australia/Brisbane",
+   "Australia/Perth",
+   "Australia/Adelaide",
+   "Australia/Hobart",
+   "Australia/Darwin",
+   "Australia/Canberra",
+   "Australia/Lord_Howe"
+  ]
+ },
+ {
+  "cc": "de",
+  "iso": "DE",
+  "name": "Germany",
+  "short": "Germany",
+  "hreflang": "en-DE",
+  "locale": "en_DE",
+  "currency": "EUR",
+  "symbol": "€",
+  "continent": "Europe",
+  "tz": [
+   "Europe/Berlin",
+   "Europe/Busingen"
+  ]
+ },
+ {
+  "cc": "fr",
+  "iso": "FR",
+  "name": "France",
+  "short": "France",
+  "hreflang": "en-FR",
+  "locale": "en_FR",
+  "currency": "EUR",
+  "symbol": "€",
+  "continent": "Europe",
+  "tz": [
+   "Europe/Paris"
+  ]
+ },
+ {
+  "cc": "ae",
+  "iso": "AE",
+  "name": "United Arab Emirates",
+  "short": "UAE",
+  "hreflang": "en-AE",
+  "locale": "en_AE",
+  "currency": "AED",
+  "symbol": "AED",
+  "continent": "Asia",
+  "tz": [
+   "Asia/Dubai"
+  ]
+ },
+ {
+  "cc": "sg",
+  "iso": "SG",
+  "name": "Singapore",
+  "short": "Singapore",
+  "hreflang": "en-SG",
+  "locale": "en_SG",
+  "currency": "SGD",
+  "symbol": "S$",
+  "continent": "Asia",
+  "tz": [
+   "Asia/Singapore"
+  ]
+ },
+ {
+  "cc": "jp",
+  "iso": "JP",
+  "name": "Japan",
+  "short": "Japan",
+  "hreflang": "en-JP",
+  "locale": "en_JP",
+  "currency": "JPY",
+  "symbol": "¥",
+  "continent": "Asia",
+  "tz": [
+   "Asia/Tokyo"
+  ]
+ }
+]

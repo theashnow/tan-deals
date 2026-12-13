@@ -4,7 +4,6 @@
   "title": "Hostinger Web Hosting",
   "brand": "Hostinger",
   "category": "hosting",
-  "store": "Hostinger",
   "summary": "Budget-friendly web hosting for blogs, business sites and small online stores.",
   "why": [
    "Beginner-friendly control panel and one-click WordPress install",
@@ -16,14 +15,63 @@
    "Longer billing terms cost less per month but need upfront payment",
    "Compare storage, website limits and backup options across plans"
   ],
-  "url": "https://www.hostinger.com/in?REFERRALCODE=THEASHNOW"
+  "offers": {
+   "in": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com/in?REFERRALCODE=THEASHNOW"
+   },
+   "us": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "uk": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "ca": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "au": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "de": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "fr": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "ae": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "sg": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "jp": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   }
+  }
  },
  {
   "slug": "hostinger-wordpress-hosting",
   "title": "Hostinger WordPress Hosting",
   "brand": "Hostinger",
   "category": "hosting",
-  "store": "Hostinger",
   "summary": "Hosting plans set up for WordPress sites, from blogs to business pages.",
   "why": [
    "WordPress can be installed in a few clicks",
@@ -35,14 +83,63 @@
    "Confirm the number of sites and visits each plan allows",
    "Look at what is included for backups and security"
   ],
-  "url": "https://www.hostinger.com/in?REFERRALCODE=THEASHNOW"
+  "offers": {
+   "in": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com/in?REFERRALCODE=THEASHNOW"
+   },
+   "us": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "uk": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "ca": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "au": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "de": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "fr": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "ae": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "sg": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "jp": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   }
+  }
  },
  {
   "slug": "hostinger-website-builder",
   "title": "Hostinger Website Builder",
   "brand": "Hostinger",
   "category": "hosting",
-  "store": "Hostinger",
   "summary": "A drag-and-drop builder for people who want a website without coding.",
   "why": [
    "No coding needed to build a simple site",
@@ -54,7 +151,57 @@
    "Builder sites are harder to move to another host later",
    "Check the renewal price as well as the first-term price"
   ],
-  "url": "https://www.hostinger.com/in?REFERRALCODE=THEASHNOW"
+  "offers": {
+   "in": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com/in?REFERRALCODE=THEASHNOW"
+   },
+   "us": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "uk": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "ca": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "au": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "de": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "fr": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "ae": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "sg": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   },
+   "jp": {
+    "store": "Hostinger",
+    "url": "https://www.hostinger.com?REFERRALCODE=THEASHNOW",
+    "local": false
+   }
+  }
  },
  {
   "slug": "casio-a158wa-1q-digital-watch",
@@ -72,7 +219,12 @@
    "Check the bracelet size against your wrist before buying",
    "Buy from Amazon or an authorised seller to avoid copies"
   ],
-  "url": "https://www.amazon.in/Casio-Vintage-Digital-Grey-Watch-A158WA-1Q/dp/B000GAYQJ0?pd_rd_w=k6XYF&content-id=amzn1.sym.b908f532-cbe7-4274-8b24-b671acc58bd2&pf_rd_p=b908f532-cbe7-4274-8b24-b671acc58bd2&pf_rd_r=76Y8S1RKRFB3Q3TJP96Q&pd_rd_wg=cToAV&pd_rd_r=e38ad5f6-d2ce-4a49-84cd-0a5e5e2f06d8&pd_rd_i=B000GAYQJ0&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=8bcfa6d027647be6f1c79a9810463a0f&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/Casio-Vintage-Digital-Grey-Watch-A158WA-1Q/dp/B000GAYQJ0?pd_rd_w=k6XYF&content-id=amzn1.sym.b908f532-cbe7-4274-8b24-b671acc58bd2&pf_rd_p=b908f532-cbe7-4274-8b24-b671acc58bd2&pf_rd_r=76Y8S1RKRFB3Q3TJP96Q&pd_rd_wg=cToAV&pd_rd_r=e38ad5f6-d2ce-4a49-84cd-0a5e5e2f06d8&pd_rd_i=B000GAYQJ0&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=8bcfa6d027647be6f1c79a9810463a0f&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "ledo-leather-watch-organizer",
@@ -90,7 +242,12 @@
    "Check the outer size and lining material in the listing",
    "Read recent reviews for finish and zip or lid quality"
   ],
-  "url": "https://www.amazon.in/LEDO-Womens-Organizer-watches-Leather/dp/B0BTTNR391?pd_rd_w=k6XYF&content-id=amzn1.sym.b908f532-cbe7-4274-8b24-b671acc58bd2&pf_rd_p=b908f532-cbe7-4274-8b24-b671acc58bd2&pf_rd_r=76Y8S1RKRFB3Q3TJP96Q&pd_rd_wg=cToAV&pd_rd_r=e38ad5f6-d2ce-4a49-84cd-0a5e5e2f06d8&pd_rd_i=B0BTTNR391&th=1&linkCode=ll2&tag=theashnow0c-21&linkId=c1bae3733e925178d0d3987ca81ec9dd&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/LEDO-Womens-Organizer-watches-Leather/dp/B0BTTNR391?pd_rd_w=k6XYF&content-id=amzn1.sym.b908f532-cbe7-4274-8b24-b671acc58bd2&pf_rd_p=b908f532-cbe7-4274-8b24-b671acc58bd2&pf_rd_r=76Y8S1RKRFB3Q3TJP96Q&pd_rd_wg=cToAV&pd_rd_r=e38ad5f6-d2ce-4a49-84cd-0a5e5e2f06d8&pd_rd_i=B0BTTNR391&th=1&linkCode=ll2&tag=theashnow0c-21&linkId=c1bae3733e925178d0d3987ca81ec9dd&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "pampers-premium-care-diapers",
@@ -108,7 +265,12 @@
    "Compare the cost per diaper across pack sizes",
    "If your baby has sensitive skin, try a small pack first"
   ],
-  "url": "https://www.amazon.in/Pampers-Premium-Care-Diapers-Monthly/dp/B07F2HMCQ2?th=1&linkCode=ll2&tag=theashnow0c-21&linkId=351dad51d4c340ef48245394f84fd884&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/Pampers-Premium-Care-Diapers-Monthly/dp/B07F2HMCQ2?th=1&linkCode=ll2&tag=theashnow0c-21&linkId=351dad51d4c340ef48245394f84fd884&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "alan-jones-mauve-sweatshirt",
@@ -126,7 +288,12 @@
    "Check fabric and wash-care details in the listing",
    "Note the return window before ordering"
   ],
-  "url": "https://www.amazon.in/Alan-Jones-Clothing-Sweatshirt-Medium_Mauve/dp/B0DCZNCGQM?th=1&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=200ef47ded770a11af03803399c391fb&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/Alan-Jones-Clothing-Sweatshirt-Medium_Mauve/dp/B0DCZNCGQM?th=1&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=200ef47ded770a11af03803399c391fb&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "allen-solly-regular-fit-jet-black",
@@ -144,7 +311,12 @@
    "Check fabric composition and wash care",
    "Compare the size chart with a shirt you already own"
   ],
-  "url": "https://www.amazon.in/Allen-Solly-Regular-AMKP317G04249_Jet-Black_Large/dp/B06Y2FG6R7?th=1&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=b34bbb3e0f86c7d3cafaf9ec69cdfab9&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/Allen-Solly-Regular-AMKP317G04249_Jet-Black_Large/dp/B06Y2FG6R7?th=1&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=b34bbb3e0f86c7d3cafaf9ec69cdfab9&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "jockey-womens-hipster",
@@ -162,7 +334,12 @@
    "Assorted means the colour you receive can vary",
    "Innerwear often has limited returns, so read the policy first"
   ],
-  "url": "https://www.amazon.in/Jockey-Womens-Hipster-1406_Dark-Assorted_L/dp/B010FMJKFS?th=1&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=338359f20c6b0be52cc9f2e486d46073&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/Jockey-Womens-Hipster-1406_Dark-Assorted_L/dp/B010FMJKFS?th=1&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=338359f20c6b0be52cc9f2e486d46073&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "trylo-t-fit-bra-mink",
@@ -180,7 +357,12 @@
    "Check padding type and fabric in the listing",
    "Innerwear often has limited returns, so read the policy first"
   ],
-  "url": "https://www.amazon.in/TRYLO-T-FIT-36-MINK-D-CUP-T-FIT-BRA-36-MINK-D-CUP/dp/B0DZCBQ225?th=1&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=cfceb26376b502fd7e7bdc248793f57c&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/TRYLO-T-FIT-36-MINK-D-CUP-T-FIT-BRA-36-MINK-D-CUP/dp/B0DZCBQ225?th=1&psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=cfceb26376b502fd7e7bdc248793f57c&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "sjeware-womens-solid-wear",
@@ -198,7 +380,12 @@
    "Check fabric and stretch details",
    "Read recent reviews for fit and colour accuracy"
   ],
-  "url": "https://www.amazon.in/SJeware-Women-Solid-Length-SJW-2013/dp/B0C3DH4XPJ?psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=1a98242440dbd4cae5bd43844668f1de&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/SJeware-Women-Solid-Length-SJW-2013/dp/B0C3DH4XPJ?psc=1&linkCode=ll2&tag=theashnow0c-21&linkId=1a98242440dbd4cae5bd43844668f1de&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "ambrane-unbreakable-braided-charging-cable",
@@ -216,7 +403,12 @@
    "Check the length and the charging speed supported",
    "Pair it with a suitable charger to get the rated speed"
   ],
-  "url": "https://www.amazon.in/Ambrane-Unbreakable-Charging-Braided-Cable/dp/B098NS6PVG?th=1&linkCode=ll2&tag=theashnow0c-21&linkId=e4f45ca285e4373c5e6ce0b4911e5230&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/Ambrane-Unbreakable-Charging-Braided-Cable/dp/B098NS6PVG?th=1&linkCode=ll2&tag=theashnow0c-21&linkId=e4f45ca285e4373c5e6ce0b4911e5230&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "cetaphil-hydrating-sulphate-free-niacinamide",
@@ -234,7 +426,12 @@
    "Confirm the product type and size in the listing",
    "If you have a skin condition, ask a dermatologist before changing your routine"
   ],
-  "url": "https://www.amazon.in/Cetaphil-Hydrating-Sulphate-Free-Niacinamide-Sensitive/dp/B01CCGW4OE?th=1&linkCode=ll2&tag=theashnow0c-21&linkId=a47d550de71aa9c708108148ef692e66&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/Cetaphil-Hydrating-Sulphate-Free-Niacinamide-Sensitive/dp/B01CCGW4OE?th=1&linkCode=ll2&tag=theashnow0c-21&linkId=a47d550de71aa9c708108148ef692e66&ref_=as_li_ss_tl"
+   }
+  }
  },
  {
   "slug": "nivea-nourishing-body-lotion-600ml",
@@ -252,6 +449,11 @@
    "Compare the price per ml across sizes",
    "Patch test if you have sensitive skin or fragrance allergies"
   ],
-  "url": "https://www.amazon.in/NIVEA-Body-Lotion-Nourishing-600ml/dp/B07VKM2HR5?th=1&linkCode=ll2&tag=theashnow0c-21&linkId=a74ab4e463984d8bc0f78904f0ac4409&ref_=as_li_ss_tl"
+  "offers": {
+   "in": {
+    "store": "Amazon India",
+    "url": "https://www.amazon.in/NIVEA-Body-Lotion-Nourishing-600ml/dp/B07VKM2HR5?th=1&linkCode=ll2&tag=theashnow0c-21&linkId=a74ab4e463984d8bc0f78904f0ac4409&ref_=as_li_ss_tl"
+   }
+  }
  }
 ]
